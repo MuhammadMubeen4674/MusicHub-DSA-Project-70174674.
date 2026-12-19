@@ -1,120 +1,150 @@
-# MusicHub-DSA-Project.
-C++ Music Player using Data Structures and Algorithms 
-MusicHub – C++ Music Player Using DSA
+# MusicHub – DSA Project
 
-A Music Management System using C++, PHP and XAMPP
+## Project Overview
 
-**1. Project Introduction**
+MusicHub is a C++ based music player application developed as a Data Structures and Algorithms (DSA) project. It provides a simple graphical user interface where users can manage their music library and perform different music operations.
 
-MusicHub is a web-based Music Management System developed using C++, PHP, HTML, CSS and JavaScript.
+Users can add, delete, search, sort, and play songs. The application also provides next and previous song navigation, playlist management, queue, and playback history.
 
-It allows users to manage their music collection through a graphical interface. The C++ backend handles music operations using Data Structures and Algorithms, while PHP connects the website with the C++ program.
+The project uses **C++, PHP, HTML, CSS, and JavaScript**. PHP connects the web interface with the C++ backend, while C++ handles the main data structure operations. Song and application data are stored in text files. No MySQL database is required.
 
-The project uses text files for data persistence instead of MySQL.
+## Group Members
 
-**2. Group Members
-**
+| Name | Roll Number |
+|---|---|
+| M Mubeen Khalid | 70174674 |
+| Fatema Murad | 70174910 |
 
-M Mubeen Khalid 70174674
-Fatema Murad 70174910
+## Technologies Used
 
-**3. Technologies Used
-**
-C++
-PHP
-HTML
-CSS
-JavaScript
-XAMPP
-Visual Studio 2022
+- C++
+- PHP
+- HTML
+- CSS
+- JavaScript
+- XAMPP
+- Visual Studio 2022
 
-**4. Data Structures
-**
-The C++ backend implements the data structures required for music management.
+## Data Structures and Algorithms
 
-The implemented structures and their operations are available in backend/main.cpp.
+The project uses the following data structures and algorithms:
 
-**5. Project Structure
-**
-**MusicHub/
+### 1. Doubly Linked List
+Used to manage the music library. It supports adding, deleting, searching, and displaying songs.
+
+### 2. Circular Linked List
+Used for playlist navigation. It allows users to move to the next and previous songs.
+
+### 3. Stack
+A linked-list-based SongStack class is implemented to demonstrate stack operations.
+
+### 4. Queue
+A linked-list-based SongQueue class is implemented to demonstrate queue operations. The application's persistent playback queue is managed separately.
+
+### 5. Linear Search
+Used to search songs by title or artist.
+
+### 6. Bubble Sort
+Used to sort songs alphabetically by title.
+
+## Project Folder Structure
+
+```text
+MusicHub/
 │
 ├── backend/
-│   └── main.cpp
+│   ├── main.cpp
+│   └── MusicHub.exe
 │
 ├── data/
-│   ├── current.txt
-│   ├── history.txt
+│   ├── songs.txt
 │   ├── queue.txt
-│   └── songs.txt
+│   ├── history.txt
+│   └── current.txt
 │
 ├── songs/
-│   └── MP3 files
+│   └── MP3 music files
 │
 ├── index.php
 ├── api.php
 ├── cpp_bridge.php
 ├── config.php
-├── README.txt
-└── README.md**
+├── README.md
+└── README.txt
+```
 
-**6. Main Features
-**
-Add and delete songs
-Search songs
-Sort music collection
-Play music
-Next and previous song navigation
-Queue management
-Playback history
-Persistent data storage
+## Installation and Setup
 
-**7. Installation and Setup
-**
-Requirements
-XAMPP
-Visual Studio 2022
-C++ development tools
-MP3 audio files
+### Step 1: Install Required Software
+- Install XAMPP.
+- Install Visual Studio 2022 with C++ development tools.
 
-**Steps
-**
-Extract the project into C:\xampp\htdocs\MusicHub.
-Start Apache from XAMPP Control Panel.
-Open Visual Studio 2022.
-Create an Empty C++ Project.
-Add backend\main.cpp.
-Build the solution using x64 and Release configuration.
-Copy the generated executable into backend.
-Rename it to MusicHub.exe.
-Add the required MP3 files into the songs folder.
-Open the following URL:
+### Step 2: Copy Project
+Extract the project folder into:
+
+```text
+C:\xampp\htdocs\MusicHub
+```
+
+### Step 3: Compile C++ Backend
+1. Open Visual Studio 2022.
+2. Create an Empty C++ Project.
+3. Add `backend/main.cpp` to the project.
+4. Build the project in x64 Release or Debug mode.
+5. Copy the generated executable into the backend folder.
+6. Name the executable:
+
+```text
+MusicHub.exe
+```
+
+### Step 4: Configure XAMPP
+1. Open XAMPP Control Panel.
+2. Start Apache.
+3. MySQL is not required for this project.
+
+### Step 5: Run the Project
+
+Open your browser and visit:
+
+```text
 http://localhost/MusicHub/
-Note: MySQL is not required.
+```
 
-**8. Data Storage
-**
-MusicHub uses text files to store:
-Song records
-Current song
-Playback history
-Queue information
-The C++ program loads the data, performs operations and saves updated information back into the text files.
+## Main Features
 
-**9. Demo Video
-**
+- Add new songs
+- Delete songs
+- Search songs by title or artist
+- Sort songs alphabetically
+- Play music
+- Next and previous song navigation
+- Manage playback queue
+- View playback history
+- Store song information in text files
+
+## How the System Works
+
+1. The user interacts with the MusicHub web interface.
+2. PHP receives requests from the browser.
+3. The PHP bridge executes the C++ backend.
+4. C++ loads data from text files.
+5. Data structures perform the requested operations.
+6. Updated information is saved back into text files.
+7. The result is returned to the web interface.
+
+## Demo Video
+
 A short demonstration video showing the project functionality will be added here.
-[(https://drive.google.com/file/d/1IoXpS9SMcC4CJJJOF51aj-r9kuztJ9cO/view?usp=drive_link)]
 
-**10. Running the Project
-**
-The C++ source code is included in this repository. The Windows executable must be compiled separately using Visual Studio 2022.
-For complete setup instructions and troubleshooting, refer to README.txt.
+[https://drive.google.com/file/d/1vcFdzjS2EshA8CgVQ1HmYqB69juX_l8r/view?usp=drive_link]
 
-**11. Repository Information
-**
-Project: MusicHub
-Course: Data Structures and Algorithms
-Repository: DSA-Project-70174674
+## Important Note
 
-GitHub: Add repository URL here.
-[https://github.com/MuhammadMubeen4674/MusicHub-DSA-Project-70174674./]
+This is an educational university project developed to demonstrate the practical use of Data Structures and Algorithms in a music player application. It is designed for local demonstration using XAMPP.
+
+## GitHub Repository
+
+**Repository Name:** DSA-Project-70174674
+
+**Group Members:** M Mubeen Khalid and Fatema Murad
